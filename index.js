@@ -56,7 +56,9 @@
     1049: "too many attempts",
     1050: "code consumed",
     1051: "ip not allowed",
-    1052: "account not activated"
+    1052: "account not activated",
+    1053: "authentication failed",
+    1054: "password renewal required"
   };
   lderror = function(opt, id){
     var _id, that, e;
