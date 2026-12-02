@@ -1,5 +1,11 @@
 # Change Logs
 
+## v2.4.10
+
+ - add 1053 `authentication failed` ( username or password incorrect, without telling which )
+ - add 1054 `password renewal required`
+
+
 ## v2.4.9
 
  - add 1052 `account not activated`

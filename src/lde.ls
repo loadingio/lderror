@@ -56,6 +56,8 @@ idmap = do
   1050: "code consumed"
   1051: "ip not allowed"
   1052: "account not activated"
+  1053: "authentication failed" # username or password incorrect, without telling which
+  1054: "password renewal required"
   # 10000 ~ 29999 preserved for customized error
 
 lderror = (opt="", id = 0) ->
